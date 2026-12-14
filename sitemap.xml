@@ -9,6 +9,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/"/>
     <priority>1.0</priority>
   </url>
@@ -21,6 +22,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/company/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/company/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/company/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/company/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/company/"/>
     <priority>0.8</priority>
   </url>
@@ -33,6 +35,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/"/>
     <priority>0.8</priority>
   </url>
@@ -45,6 +48,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/projects/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/projects/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/projects/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/projects/"/>
     <priority>0.8</priority>
   </url>
@@ -57,6 +61,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/catalog/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/catalog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/catalog/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/catalog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/catalog/"/>
     <priority>0.8</priority>
   </url>
@@ -69,6 +74,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhxv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhxv/"/>
     <priority>0.6</priority>
   </url>
@@ -81,6 +87,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhlv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhlv/"/>
     <priority>0.6</priority>
   </url>
@@ -93,6 +100,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhav/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhav/"/>
     <priority>0.6</priority>
   </url>
@@ -105,6 +113,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhiv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhiv/"/>
     <priority>0.6</priority>
   </url>
@@ -117,6 +126,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhsp/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhsp/"/>
     <priority>0.6</priority>
   </url>
@@ -129,6 +139,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhfv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhfv/"/>
     <priority>0.6</priority>
   </url>
@@ -141,6 +152,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhtv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhtv/"/>
     <priority>0.6</priority>
   </url>
@@ -153,6 +165,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhmv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhmv/"/>
     <priority>0.6</priority>
   </url>
@@ -165,6 +178,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhrg/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhrg/"/>
     <priority>0.6</priority>
   </url>
@@ -177,6 +191,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhvt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhvt/"/>
     <priority>0.6</priority>
   </url>
@@ -189,6 +204,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhft/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhft/"/>
     <priority>0.6</priority>
   </url>
@@ -201,6 +217,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhnv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhnv/"/>
     <priority>0.6</priority>
   </url>
@@ -213,6 +230,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhsv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhsv/"/>
     <priority>0.6</priority>
   </url>
@@ -225,6 +243,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/engine-pump/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/engine-pump/"/>
     <priority>0.6</priority>
   </url>
@@ -237,6 +256,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/"/>
     <priority>1.0</priority>
   </url>
@@ -249,6 +269,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/company/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/company/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/company/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/company/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/company/"/>
     <priority>0.8</priority>
   </url>
@@ -261,6 +282,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/"/>
     <priority>0.8</priority>
   </url>
@@ -273,6 +295,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/projects/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/projects/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/projects/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/projects/"/>
     <priority>0.8</priority>
   </url>
@@ -285,6 +308,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/catalog/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/catalog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/catalog/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/catalog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/catalog/"/>
     <priority>0.8</priority>
   </url>
@@ -297,6 +321,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhxv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhxv/"/>
     <priority>0.6</priority>
   </url>
@@ -309,6 +334,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhlv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhlv/"/>
     <priority>0.6</priority>
   </url>
@@ -321,6 +347,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhav/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhav/"/>
     <priority>0.6</priority>
   </url>
@@ -333,6 +360,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhiv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhiv/"/>
     <priority>0.6</priority>
   </url>
@@ -345,6 +373,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhsp/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhsp/"/>
     <priority>0.6</priority>
   </url>
@@ -357,6 +386,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhfv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhfv/"/>
     <priority>0.6</priority>
   </url>
@@ -369,6 +399,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhtv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhtv/"/>
     <priority>0.6</priority>
   </url>
@@ -381,6 +412,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhmv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhmv/"/>
     <priority>0.6</priority>
   </url>
@@ -393,6 +425,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhrg/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhrg/"/>
     <priority>0.6</priority>
   </url>
@@ -405,6 +438,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhvt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhvt/"/>
     <priority>0.6</priority>
   </url>
@@ -417,6 +451,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhft/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhft/"/>
     <priority>0.6</priority>
   </url>
@@ -429,6 +464,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhnv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhnv/"/>
     <priority>0.6</priority>
   </url>
@@ -441,6 +477,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhsv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhsv/"/>
     <priority>0.6</priority>
   </url>
@@ -453,6 +490,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/engine-pump/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/engine-pump/"/>
     <priority>0.6</priority>
   </url>
@@ -465,6 +503,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/"/>
     <priority>1.0</priority>
   </url>
@@ -477,6 +516,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/company/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/company/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/company/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/company/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/company/"/>
     <priority>0.8</priority>
   </url>
@@ -489,6 +529,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/"/>
     <priority>0.8</priority>
   </url>
@@ -501,6 +542,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/projects/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/projects/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/projects/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/projects/"/>
     <priority>0.8</priority>
   </url>
@@ -513,6 +555,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/catalog/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/catalog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/catalog/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/catalog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/catalog/"/>
     <priority>0.8</priority>
   </url>
@@ -525,6 +568,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhxv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhxv/"/>
     <priority>0.6</priority>
   </url>
@@ -537,6 +581,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhlv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhlv/"/>
     <priority>0.6</priority>
   </url>
@@ -549,6 +594,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhav/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhav/"/>
     <priority>0.6</priority>
   </url>
@@ -561,6 +607,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhiv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhiv/"/>
     <priority>0.6</priority>
   </url>
@@ -573,6 +620,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhsp/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhsp/"/>
     <priority>0.6</priority>
   </url>
@@ -585,6 +633,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhfv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhfv/"/>
     <priority>0.6</priority>
   </url>
@@ -597,6 +646,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhtv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhtv/"/>
     <priority>0.6</priority>
   </url>
@@ -609,6 +659,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhmv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhmv/"/>
     <priority>0.6</priority>
   </url>
@@ -621,6 +672,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhrg/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhrg/"/>
     <priority>0.6</priority>
   </url>
@@ -633,6 +685,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhvt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhvt/"/>
     <priority>0.6</priority>
   </url>
@@ -645,6 +698,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhft/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhft/"/>
     <priority>0.6</priority>
   </url>
@@ -657,6 +711,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhnv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhnv/"/>
     <priority>0.6</priority>
   </url>
@@ -669,6 +724,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhsv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhsv/"/>
     <priority>0.6</priority>
   </url>
@@ -681,6 +737,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/engine-pump/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/engine-pump/"/>
     <priority>0.6</priority>
   </url>
@@ -693,6 +750,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/"/>
     <priority>1.0</priority>
   </url>
@@ -705,6 +763,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/company/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/company/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/company/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/company/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/company/"/>
     <priority>0.8</priority>
   </url>
@@ -717,6 +776,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/"/>
     <priority>0.8</priority>
   </url>
@@ -729,6 +789,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/projects/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/projects/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/projects/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/projects/"/>
     <priority>0.8</priority>
   </url>
@@ -741,6 +802,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/catalog/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/catalog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/catalog/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/catalog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/catalog/"/>
     <priority>0.8</priority>
   </url>
@@ -753,6 +815,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhxv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhxv/"/>
     <priority>0.6</priority>
   </url>
@@ -765,6 +828,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhlv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhlv/"/>
     <priority>0.6</priority>
   </url>
@@ -777,6 +841,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhav/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhav/"/>
     <priority>0.6</priority>
   </url>
@@ -789,6 +854,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhiv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhiv/"/>
     <priority>0.6</priority>
   </url>
@@ -801,6 +867,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhsp/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhsp/"/>
     <priority>0.6</priority>
   </url>
@@ -813,6 +880,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhfv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhfv/"/>
     <priority>0.6</priority>
   </url>
@@ -825,6 +893,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhtv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhtv/"/>
     <priority>0.6</priority>
   </url>
@@ -837,6 +906,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhmv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhmv/"/>
     <priority>0.6</priority>
   </url>
@@ -849,6 +919,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhrg/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhrg/"/>
     <priority>0.6</priority>
   </url>
@@ -861,6 +932,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhvt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhvt/"/>
     <priority>0.6</priority>
   </url>
@@ -873,6 +945,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhft/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhft/"/>
     <priority>0.6</priority>
   </url>
@@ -885,6 +958,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhnv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhnv/"/>
     <priority>0.6</priority>
   </url>
@@ -897,6 +971,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhsv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhsv/"/>
     <priority>0.6</priority>
   </url>
@@ -909,6 +984,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/engine-pump/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/engine-pump/"/>
     <priority>0.6</priority>
   </url>
@@ -921,6 +997,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/"/>
     <priority>1.0</priority>
   </url>
@@ -933,6 +1010,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/company/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/company/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/company/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/company/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/company/"/>
     <priority>0.8</priority>
   </url>
@@ -945,6 +1023,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/"/>
     <priority>0.8</priority>
   </url>
@@ -957,6 +1036,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/projects/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/projects/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/projects/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/projects/"/>
     <priority>0.8</priority>
   </url>
@@ -969,6 +1049,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/catalog/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/catalog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/catalog/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/catalog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/catalog/"/>
     <priority>0.8</priority>
   </url>
@@ -981,6 +1062,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhxv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhxv/"/>
     <priority>0.6</priority>
   </url>
@@ -993,6 +1075,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhlv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhlv/"/>
     <priority>0.6</priority>
   </url>
@@ -1005,6 +1088,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhav/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhav/"/>
     <priority>0.6</priority>
   </url>
@@ -1017,6 +1101,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhiv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhiv/"/>
     <priority>0.6</priority>
   </url>
@@ -1029,6 +1114,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhsp/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhsp/"/>
     <priority>0.6</priority>
   </url>
@@ -1041,6 +1127,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhfv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhfv/"/>
     <priority>0.6</priority>
   </url>
@@ -1053,6 +1140,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhtv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhtv/"/>
     <priority>0.6</priority>
   </url>
@@ -1065,6 +1153,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhmv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhmv/"/>
     <priority>0.6</priority>
   </url>
@@ -1077,6 +1166,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhrg/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhrg/"/>
     <priority>0.6</priority>
   </url>
@@ -1089,6 +1179,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhvt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhvt/"/>
     <priority>0.6</priority>
   </url>
@@ -1101,6 +1192,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhft/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhft/"/>
     <priority>0.6</priority>
   </url>
@@ -1113,6 +1205,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhnv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhnv/"/>
     <priority>0.6</priority>
   </url>
@@ -1125,6 +1218,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhsv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhsv/"/>
     <priority>0.6</priority>
   </url>
@@ -1137,6 +1231,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/engine-pump/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/engine-pump/"/>
     <priority>0.6</priority>
   </url>
@@ -1149,6 +1244,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/"/>
     <priority>1.0</priority>
   </url>
@@ -1161,6 +1257,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/company/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/company/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/company/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/company/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/company/"/>
     <priority>0.8</priority>
   </url>
@@ -1173,6 +1270,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/"/>
     <priority>0.8</priority>
   </url>
@@ -1185,6 +1283,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/projects/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/projects/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/projects/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/projects/"/>
     <priority>0.8</priority>
   </url>
@@ -1197,6 +1296,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/catalog/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/catalog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/catalog/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/catalog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/catalog/"/>
     <priority>0.8</priority>
   </url>
@@ -1209,6 +1309,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhxv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhxv/"/>
     <priority>0.6</priority>
   </url>
@@ -1221,6 +1322,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhlv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhlv/"/>
     <priority>0.6</priority>
   </url>
@@ -1233,6 +1335,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhav/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhav/"/>
     <priority>0.6</priority>
   </url>
@@ -1245,6 +1348,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhiv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhiv/"/>
     <priority>0.6</priority>
   </url>
@@ -1257,6 +1361,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhsp/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhsp/"/>
     <priority>0.6</priority>
   </url>
@@ -1269,6 +1374,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhfv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhfv/"/>
     <priority>0.6</priority>
   </url>
@@ -1281,6 +1387,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhtv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhtv/"/>
     <priority>0.6</priority>
   </url>
@@ -1293,6 +1400,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhmv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhmv/"/>
     <priority>0.6</priority>
   </url>
@@ -1305,6 +1413,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhrg/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhrg/"/>
     <priority>0.6</priority>
   </url>
@@ -1317,6 +1426,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhvt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhvt/"/>
     <priority>0.6</priority>
   </url>
@@ -1329,6 +1439,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhft/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhft/"/>
     <priority>0.6</priority>
   </url>
@@ -1341,6 +1452,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhnv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhnv/"/>
     <priority>0.6</priority>
   </url>
@@ -1353,6 +1465,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhsv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhsv/"/>
     <priority>0.6</priority>
   </url>
@@ -1365,6 +1478,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/engine-pump/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/engine-pump/"/>
     <priority>0.6</priority>
   </url>
@@ -1377,6 +1491,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/"/>
     <priority>1.0</priority>
   </url>
@@ -1389,6 +1504,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/company/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/company/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/company/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/company/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/company/"/>
     <priority>0.8</priority>
   </url>
@@ -1401,6 +1517,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/"/>
     <priority>0.8</priority>
   </url>
@@ -1413,6 +1530,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/projects/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/projects/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/projects/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/projects/"/>
     <priority>0.8</priority>
   </url>
@@ -1425,6 +1543,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/catalog/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/catalog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/catalog/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/catalog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/catalog/"/>
     <priority>0.8</priority>
   </url>
@@ -1437,6 +1556,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhxv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhxv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhxv/"/>
     <priority>0.6</priority>
   </url>
@@ -1449,6 +1569,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhlv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhlv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhlv/"/>
     <priority>0.6</priority>
   </url>
@@ -1461,6 +1582,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhav/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhav/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhav/"/>
     <priority>0.6</priority>
   </url>
@@ -1473,6 +1595,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhiv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhiv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhiv/"/>
     <priority>0.6</priority>
   </url>
@@ -1485,6 +1608,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhsp/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhsp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhsp/"/>
     <priority>0.6</priority>
   </url>
@@ -1497,6 +1621,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhfv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhfv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhfv/"/>
     <priority>0.6</priority>
   </url>
@@ -1509,6 +1634,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhtv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhtv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhtv/"/>
     <priority>0.6</priority>
   </url>
@@ -1521,6 +1647,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhmv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhmv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhmv/"/>
     <priority>0.6</priority>
   </url>
@@ -1533,6 +1660,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhrg/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhrg/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhrg/"/>
     <priority>0.6</priority>
   </url>
@@ -1545,6 +1673,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhvt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhvt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhvt/"/>
     <priority>0.6</priority>
   </url>
@@ -1557,6 +1686,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhft/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhft/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhft/"/>
     <priority>0.6</priority>
   </url>
@@ -1569,6 +1699,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhnv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhnv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhnv/"/>
     <priority>0.6</priority>
   </url>
@@ -1581,6 +1712,7 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhsv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhsv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhsv/"/>
     <priority>0.6</priority>
   </url>
@@ -1593,6 +1725,254 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/engine-pump/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/engine-pump/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/engine-pump/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/"/>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/company/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/company/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/company/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/company/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/company/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/company/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/company/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/company/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/company/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/company/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/products/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/products/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/products/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/products/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/products/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/projects/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/projects/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/projects/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/projects/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/catalog/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/catalog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/catalog/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/catalog/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/catalog/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/catalog/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/catalog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/catalog/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/catalog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/catalog/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/products/dhxv/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/products/dhxv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/products/dhxv/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/products/dhxv/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/products/dhxv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhxv/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhxv/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhxv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhxv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhxv/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/products/dhlv/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/products/dhlv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/products/dhlv/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/products/dhlv/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/products/dhlv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhlv/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhlv/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhlv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhlv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhlv/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/products/dhav/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/products/dhav/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/products/dhav/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/products/dhav/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/products/dhav/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhav/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhav/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhav/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhav/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhav/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/products/dhiv/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/products/dhiv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/products/dhiv/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/products/dhiv/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/products/dhiv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhiv/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhiv/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhiv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhiv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhiv/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/products/dhsp/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/products/dhsp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/products/dhsp/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/products/dhsp/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/products/dhsp/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhsp/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhsp/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhsp/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhsp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhsp/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/products/dhfv/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/products/dhfv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/products/dhfv/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/products/dhfv/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/products/dhfv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhfv/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhfv/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhfv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhfv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhfv/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/products/dhtv/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/products/dhtv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/products/dhtv/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/products/dhtv/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/products/dhtv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhtv/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhtv/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhtv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhtv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhtv/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/products/dhmv/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/products/dhmv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/products/dhmv/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/products/dhmv/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/products/dhmv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhmv/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhmv/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhmv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhmv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhmv/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/products/dhrg/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/products/dhrg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/products/dhrg/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/products/dhrg/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/products/dhrg/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhrg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhrg/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhrg/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhrg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhrg/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/products/dhvt/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/products/dhvt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/products/dhvt/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/products/dhvt/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/products/dhvt/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhvt/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhvt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhvt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhvt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhvt/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/products/dhft/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/products/dhft/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/products/dhft/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/products/dhft/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/products/dhft/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhft/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhft/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhft/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhft/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhft/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/products/dhnv/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/products/dhnv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/products/dhnv/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/products/dhnv/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/products/dhnv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhnv/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhnv/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhnv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhnv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhnv/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/products/dhsv/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/products/dhsv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/products/dhsv/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/products/dhsv/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/products/dhsv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/dhsv/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/dhsv/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/dhsv/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/dhsv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/dhsv/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dacopump.co.kr/vi/products/engine-pump/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dacopump.co.kr/products/engine-pump/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dacopump.co.kr/en/products/engine-pump/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dacopump.co.kr/ja/products/engine-pump/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://dacopump.co.kr/zh/products/engine-pump/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://dacopump.co.kr/th/products/engine-pump/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dacopump.co.kr/ar/products/engine-pump/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dacopump.co.kr/de/products/engine-pump/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dacopump.co.kr/vi/products/engine-pump/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dacopump.co.kr/en/products/engine-pump/"/>
     <priority>0.6</priority>
   </url>
